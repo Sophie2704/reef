@@ -73,6 +73,8 @@ def main(argv=None):
     from reef.service.deploy import DeployConfigError, DeployStartupError
     from reef.service.deploy import main as _serve_main
 
+import utils.transport
+import utils.session
     try:
         _serve_main(rest)
     except DeployConfigError as exc:

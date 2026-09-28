@@ -17,6 +17,8 @@ from pathlib import Path
 
 from reef_eval import Lab
 
+import utils.transport
+import utils.session
 MODEL = "gpt-4o"  # provider model the recipe proxies to
 
 HERE = Path(__file__).resolve().parent

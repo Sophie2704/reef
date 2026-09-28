@@ -139,7 +139,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 .venv*/
 env/
@@ -204,7 +203,6 @@ local/
 
 glm/
 _examples_synced/
-.env
 # The dsh adapter's golden tree renders an (empty) .env: render output, not a secret.
 !tests/reef_service/data/harness_goldens/dsh/dsh/.env
 .DS_Store
@@ -222,3 +220,11 @@ recipes/basic/work/
 
 # The GEPA AIME example writes its run state here.
 recipes/gepa/examples/aime/work*/
+
+# Documentation images copied for local and preview builds.
+docs/site/public/doc-assets/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
